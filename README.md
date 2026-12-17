@@ -1,5 +1,7 @@
 # Tickwatch
 
+**Download:** [Modrinth](https://modrinth.com/mod/fiw-clock) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/fiw-clock)
+
 **Tickwatch** is a tiny, server-side Minecraft mod that records each player's **playtime**,
 **AFK time**, **sessions**, **player & mob kills**, **deaths**, **kill streaks** and **join history**,
 stores them in a plain JSON file per world, and (optionally) mirrors them into **LuckPerms meta** so
